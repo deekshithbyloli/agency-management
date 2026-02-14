@@ -170,7 +170,10 @@ function MyComponent() {
 - Firefox (latest)
 - Safari (latest)
 - Edge (latest)
+## Project Links
+Live Demo: https://agency-management-form.vercel.app/
 
+GitHub Repository: https://github.com/deekshithbyloli/agency-management
 ## License
 
 MIT
